@@ -1,0 +1,5 @@
+*.log
+state.json
+heartbeat.json
+.env
+node_modules/
